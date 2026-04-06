@@ -1,0 +1,12 @@
+{% comment %}
+  TAGURA Urgency Badge (Light Luxury)
+{% endcomment %}
+
+{% liquid
+  assign urgency_type = type | default: 'limited'
+  assign urgency_msg  = message | default: 'Limited Stock Available'
+%}
+
+<div class="tagura-urgency tagura-urgency--{{ urgency_type }}" role="status" aria-live="polite">
+  • {{ urgency_msg }}
+</div>

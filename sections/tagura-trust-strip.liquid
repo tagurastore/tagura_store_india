@@ -1,0 +1,27 @@
+<div class="tagura-trust-section color-{{ section.settings.color_scheme }}">
+  {% render 'tagura-trust-strip' %}
+</div>
+
+{% schema %}
+{
+  "name": "TAGURA Trust Strip",
+  "tag": "section",
+  "class": "section-wrapper",
+  "settings": [
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
+  ],
+  "presets": [
+    {
+      "name": "TAGURA Trust Strip"
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}
